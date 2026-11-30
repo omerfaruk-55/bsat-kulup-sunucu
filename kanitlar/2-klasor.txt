@@ -1,0 +1,2 @@
+drwxrwxr-x 2 ofgumus kulup 4096 Nov 30 16:11 /srv/kulup
+kulup:x:1001:ofgumus
