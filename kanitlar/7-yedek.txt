@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 ofgumus ofgumus 455 Dec  6 04:10 kulup-2026-12-06.tar.gz
+srv/kulup/
+srv/kulup/index.html
