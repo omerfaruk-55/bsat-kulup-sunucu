@@ -1,0 +1,9 @@
+Nov 30 16:53:10 mini-monster systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Nov 30 16:53:10 mini-monster systemd[1]: nginx.service: Deactivated successfully.
+Nov 30 16:53:10 mini-monster systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+-- Boot cb26fb6ad88f4e00bfadd01714aaf50a --
+Dec 06 01:23:17 mini-monster systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 06 01:23:17 mini-monster systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [06/Dec/2026:04:02:26 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [06/Dec/2026:04:04:10 +0300] "GET / HTTP/1.1" 200 308 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+::1 - - [06/Dec/2026:04:04:10 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "http://localhost:8019/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
